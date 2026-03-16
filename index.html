@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sneha Sindhu | HR & Finance Manager | Dubai, UAE</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Nunito+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F8F7F4;
+    --bg2: #FFFFFF;
+    --bg3: #F0EEE9;
+    --navy: #1B2B4B;
+    --navy-mid: #2E4270;
+    --teal: #0F7B6C;
+    --teal-light: #E6F5F2;
+    --teal-mid: rgba(15,123,108,0.12);
+    --amber: #B5813A;
+    --amber-light: #FAF3E7;
+    --amber-border: rgba(181,129,58,0.25);
+    --text: #1B2B4B;
+    --muted: #5A6A7E;
+    --light: #8A98AA;
+    --border: rgba(27,43,75,0.10);
+    --border-mid: rgba(27,43,75,0.18);
+    --shadow: 0 2px 16px rgba(27,43,75,0.07);
+    --shadow-hover: 0 6px 28px rgba(27,43,75,0.12);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Nunito Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1rem 4rem;
+    background: rgba(248,247,244,0.96);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(10px);
+  }
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem; color: var(--navy); font-weight: 400;
+    letter-spacing: 0.02em;
+  }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .nav-links a {
+    color: var(--muted); text-decoration: none;
+    font-size: 0.8rem; letter-spacing: 0.07em; text-transform: uppercase; font-weight: 500;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--teal); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh; display: flex; align-items: center;
+    padding: 8rem 4rem 4rem;
+    background: var(--bg2);
+    position: relative; overflow: hidden;
+  }
+  .hero-highlight {
+    display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 2.5rem;
+  }
+  .hero-chip {
+    display: flex; align-items: center; gap: 8px;
+    background: var(--teal-light); border: 1px solid rgba(15,123,108,0.2);
+    border-radius: 8px; padding: 0.55rem 1rem;
+    font-size: 0.8rem; font-weight: 600; color: var(--teal);
+  }
+  .hero-chip.amber-chip {
+    background: var(--amber-light); border-color: var(--amber-border); color: var(--amber);
+  }
+  .hero-content { max-width: 720px; position: relative; z-index: 2; }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--teal); font-weight: 600; margin-bottom: 1.5rem;
+  }
+  .hero-eyebrow::before {
+    content: ''; display: block; width: 28px; height: 2px;
+    background: var(--teal); border-radius: 1px;
+  }
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+    font-weight: 400; line-height: 1.1; letter-spacing: -0.01em;
+    color: var(--navy); margin-bottom: 0.25rem; white-space: nowrap;
+  }
+  h1 em { font-style: italic; color: var(--teal); }
+  .hero-role {
+    font-size: 0.82rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--light); margin-bottom: 1.5rem; font-weight: 500;
+  }
+  .hero-desc {
+    color: var(--muted); font-size: 1rem; line-height: 1.85;
+    max-width: 500px; margin-bottom: 2.5rem;
+  }
+  .hero-stats {
+    display: flex; gap: 0; margin-bottom: 2.5rem; width: fit-content;
+    border: 1px solid var(--border-mid); border-radius: 10px; overflow: hidden;
+  }
+  .stat { padding: 1rem 1.8rem; text-align: center; border-right: 1px solid var(--border); background: var(--bg2); }
+  .stat:last-child { border-right: none; }
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.9rem; font-weight: 600; color: var(--teal); display: block; line-height: 1.1;
+  }
+  .stat-label { font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--light); }
+  .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .btn-primary {
+    padding: 0.85rem 2rem; background: var(--navy); color: #fff;
+    border: none; border-radius: 7px; font-family: 'Nunito Sans', sans-serif;
+    font-size: 0.8rem; letter-spacing: 0.09em; text-transform: uppercase;
+    cursor: pointer; text-decoration: none; font-weight: 600;
+    transition: background 0.2s, transform 0.15s;
+  }
+  .btn-primary:hover { background: var(--navy-mid); transform: translateY(-1px); }
+  .btn-outline {
+    padding: 0.85rem 2rem; background: transparent; color: var(--teal);
+    border: 1.5px solid var(--teal); border-radius: 7px;
+    font-size: 0.8rem; letter-spacing: 0.09em; text-transform: uppercase;
+    cursor: pointer; text-decoration: none; font-weight: 600;
+    transition: background 0.2s, color 0.2s;
+  }
+  .btn-outline:hover { background: var(--teal); color: #fff; }
+
+  /* ── SECTIONS ── */
+  section { padding: 6rem 4rem; }
+  section:nth-child(odd) { background: var(--bg); }
+  section:nth-child(even) { background: var(--bg2); }
+  .section-eyebrow {
+    font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--teal); font-weight: 600; margin-bottom: 0.6rem;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .section-eyebrow::before { content: ''; width: 20px; height: 2px; background: var(--teal); border-radius: 1px; }
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.9rem, 3vw, 2.8rem);
+    font-weight: 400; line-height: 1.2;
+    color: var(--navy); margin-bottom: 0.8rem;
+  }
+  .section-intro { color: var(--muted); max-width: 540px; margin-bottom: 3rem; font-size: 0.98rem; }
+
+  /* ── EXPERTISE ── */
+  .expertise-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 1.25rem;
+  }
+  .expertise-card {
+    background: var(--bg2); border: 1px solid var(--border);
+    border-radius: 14px; padding: 1.8rem;
+    box-shadow: var(--shadow);
+    transition: box-shadow 0.25s, transform 0.2s, border-color 0.2s;
+  }
+  .expertise-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-3px); border-color: var(--border-mid); }
+  .exp-icon {
+    width: 42px; height: 42px; border-radius: 10px;
+    background: var(--teal-light); display: flex; align-items: center; justify-content: center;
+    margin-bottom: 1.1rem;
+  }
+  .exp-icon svg { width: 20px; height: 20px; }
+  .exp-title { font-size: 0.95rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--navy); }
+  .exp-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.72; }
+  .exp-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 1rem; }
+  .tag {
+    font-size: 0.65rem; letter-spacing: 0.06em; text-transform: uppercase;
+    padding: 3px 9px; border-radius: 20px;
+    border: 1px solid var(--border-mid); color: var(--muted);
+    background: var(--bg);
+  }
+  .tag-teal { border-color: rgba(15,123,108,0.3); color: var(--teal); background: var(--teal-light); }
+  .tag-amber { border-color: var(--amber-border); color: var(--amber); background: var(--amber-light); }
+
+  /* ── PROJECTS ── */
+  .projects-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; }
+  @media (max-width: 820px) { .projects-grid { grid-template-columns: 1fr; } }
+  .project-card {
+    background: var(--bg2); border: 1px solid var(--border);
+    border-radius: 14px; padding: 2rem;
+    position: relative; overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: box-shadow 0.25s, transform 0.2s;
+  }
+  .project-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-3px); }
+  .project-card.featured {
+    grid-column: 1 / -1;
+    display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 2.5rem; align-items: center;
+  }
+  @media (max-width: 820px) { .project-card.featured { grid-template-columns: 1fr; } }
+  .project-accent {
+    position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    background: linear-gradient(90deg, var(--teal), var(--navy));
+    border-radius: 14px 14px 0 0;
+  }
+  .project-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem; font-weight: 400;
+    color: rgba(27,43,75,0.06);
+    position: absolute; top: 1rem; right: 1.5rem; line-height: 1;
+  }
+  .project-category {
+    font-size: 0.67rem; letter-spacing: 0.13em; text-transform: uppercase;
+    color: var(--teal); font-weight: 600; margin-bottom: 0.7rem;
+  }
+  .project-title { font-size: 1.05rem; font-weight: 600; margin-bottom: 0.55rem; color: var(--navy); line-height: 1.4; }
+  .project-desc { font-size: 0.83rem; color: var(--muted); line-height: 1.78; margin-bottom: 1.2rem; }
+  .project-outcomes { list-style: none; }
+  .project-outcomes li {
+    font-size: 0.81rem; color: var(--muted); padding: 0.32rem 0;
+    border-bottom: 1px solid var(--border);
+    display: flex; gap: 8px; align-items: flex-start;
+  }
+  .project-outcomes li:last-child { border-bottom: none; }
+  .project-outcomes li::before {
+    content: ''; display: block; width: 5px; height: 5px;
+    background: var(--teal); border-radius: 50%; flex-shrink: 0; margin-top: 7px;
+  }
+
+  /* DEMO BOX */
+  .demo-area {
+    background: var(--bg); border: 1px solid var(--border);
+    border-radius: 10px; padding: 1.4rem; font-size: 0.82rem;
+  }
+  .demo-header {
+    font-size: 0.67rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--light); margin-bottom: 1rem; padding-bottom: 0.7rem;
+    border-bottom: 1px solid var(--border); font-weight: 600;
+  }
+  .demo-row { display: flex; justify-content: space-between; align-items: center; padding: 0.45rem 0; border-bottom: 1px solid var(--border); }
+  .demo-row:last-child { border-bottom: none; }
+  .demo-label { color: var(--muted); }
+  .demo-value { font-weight: 600; color: var(--navy); }
+  .demo-value.pos { color: #157A4A; }
+  .demo-value.warn { color: #B5813A; }
+  .demo-value.teal { color: var(--teal); }
+  .demo-pill {
+    font-size: 0.65rem; padding: 2px 8px; border-radius: 20px;
+    background: #E6F7EF; color: #157A4A; font-weight: 600;
+  }
+
+  /* ── SKILLS ── */
+  .skills-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; }
+  @media (max-width: 700px) { .skills-layout { grid-template-columns: 1fr; } }
+  .skill-group-title {
+    font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--navy); font-weight: 600; margin-bottom: 1.5rem;
+    padding-bottom: 0.6rem; border-bottom: 2px solid var(--teal-light);
+  }
+  .skill-item { margin-bottom: 1.2rem; }
+  .skill-top { display: flex; justify-content: space-between; margin-bottom: 6px; }
+  .skill-name { font-size: 0.85rem; color: var(--text); font-weight: 500; }
+  .skill-pct { font-size: 0.72rem; color: var(--light); font-weight: 500; }
+  .skill-bar { height: 4px; background: var(--bg3); border-radius: 3px; overflow: hidden; }
+  .skill-fill { height: 100%; background: linear-gradient(90deg, var(--teal), var(--navy-mid)); border-radius: 3px; }
+
+  /* ── CERTS ── */
+  .certs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; margin-top: 2.5rem; }
+  .cert-card {
+    background: var(--bg2); border: 1px solid var(--border);
+    border-radius: 12px; padding: 1.25rem 1.4rem;
+    display: flex; gap: 12px; align-items: flex-start;
+    box-shadow: var(--shadow); transition: box-shadow 0.2s, transform 0.2s;
+  }
+  .cert-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); }
+  .cert-icon { font-size: 1.3rem; flex-shrink: 0; margin-top: 2px; }
+  .cert-name { font-size: 0.85rem; font-weight: 600; margin-bottom: 0.2rem; color: var(--navy); }
+  .cert-body { font-size: 0.73rem; color: var(--muted); line-height: 1.5; }
+
+  /* ── CONTACT ── */
+  #contact { background: var(--navy) !important; }
+  #contact .section-eyebrow { color: rgba(230,245,242,0.7); }
+  #contact .section-eyebrow::before { background: rgba(230,245,242,0.5); }
+  #contact h2 { color: #fff; }
+  #contact .section-intro { color: rgba(255,255,255,0.65); }
+  .contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+  @media (max-width: 700px) { .contact-layout { grid-template-columns: 1fr; } }
+  .contact-item { display: flex; gap: 14px; margin-bottom: 1.5rem; align-items: flex-start; }
+  .contact-icon {
+    width: 38px; height: 38px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 9px; display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; background: rgba(255,255,255,0.07);
+  }
+  .contact-detail .lbl { font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.45); margin-bottom: 2px; }
+  .contact-detail .val { font-size: 0.9rem; color: rgba(255,255,255,0.9); }
+  .contact-detail a { color: #6DD9CE; text-decoration: none; }
+  .avail-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(74,222,128,0.12); border: 1px solid rgba(74,222,128,0.25);
+    border-radius: 20px; padding: 0.45rem 1.1rem; margin-bottom: 1.8rem;
+    font-size: 0.75rem; color: #6EE7A0; font-weight: 500;
+  }
+  .avail-dot { width: 6px; height: 6px; border-radius: 50%; background: #6EE7A0; animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
+  .contact-panel {
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 14px; padding: 2rem;
+  }
+  .contact-panel-title {
+    font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: rgba(255,255,255,0.45); margin-bottom: 1rem; font-weight: 600;
+  }
+  .tag-light {
+    font-size: 0.65rem; letter-spacing: 0.06em; text-transform: uppercase;
+    padding: 4px 10px; border-radius: 20px; font-weight: 500;
+    border: 1px solid rgba(255,255,255,0.15); color: rgba(255,255,255,0.7);
+    display: inline-block; margin: 0 4px 6px 0;
+  }
+  .tag-light.bright {
+    background: rgba(109,217,206,0.15); border-color: rgba(109,217,206,0.3); color: #6DD9CE;
+  }
+  .btn-white {
+    display: block; text-align: center; margin-top: 1.5rem;
+    padding: 0.85rem 2rem; background: #fff; color: var(--navy);
+    border: none; border-radius: 7px; font-family: 'Nunito Sans', sans-serif;
+    font-size: 0.8rem; letter-spacing: 0.09em; text-transform: uppercase;
+    cursor: pointer; text-decoration: none; font-weight: 700;
+    transition: opacity 0.2s;
+  }
+  .btn-white:hover { opacity: 0.9; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #131F35; padding: 1.8rem 4rem; text-align: center;
+    color: rgba(255,255,255,0.35); font-size: 0.75rem; letter-spacing: 0.05em;
+  }
+
+  /* ── FADE IN ── */
+  .fade-in { opacity: 0; transform: translateY(18px); transition: opacity 0.65s ease, transform 0.65s ease; }
+  .fade-in.visible { opacity: 1; transform: none; }
+  @media (max-width: 640px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { display: none; }
+    section { padding: 4rem 1.5rem; }
+    .hero { padding: 6rem 1.5rem 3rem; flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <span class="nav-logo">Sneha Sindhu</span>
+  <ul class="nav-links">
+    <li><a href="#expertise">Expertise</a></li>
+    <li><a href="#projects">Work</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" style="background:var(--bg2);padding-top:8rem;">
+  <div class="hero-content fade-in">
+    <div class="hero-eyebrow">HR & Finance Leader · Dubai, UAE</div>
+    <h1><em>Sneha Sindhu</em></h1>
+    <p class="hero-role">HR Manager · Finance Manager · UAE Compliance Specialist</p>
+    <p class="hero-desc">
+      10 years of Finance & HR leadership across India and the UAE — managing multi-entity group operations spanning IT, Hospitality, Watersports & Leisure, Technical Services, and General Trading. I build systems that make compliance seamless, automate payroll governance, and turn financial data into the strategic insight that drives boardroom decisions.
+    </p>
+    <div class="hero-highlight">
+      <div class="hero-chip">✦ UAE VAT & Corporate Tax Expert</div>
+      <div class="hero-chip">✦ 7 Group Companies Managed</div>
+      <div class="hero-chip amber-chip">✦ Certified AML · SAP Certified</div>
+      <div class="hero-chip amber-chip">✦ Best Employee Award × 2</div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">10</span>
+        <span class="stat-label">Yrs Experience</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">7</span>
+        <span class="stat-label">Entities Led</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">2×</span>
+        <span class="stat-label">Best Employee</span>
+      </div>
+    </div>
+    <div class="hero-cta">
+      <a href="#contact" class="btn-primary">Hire Me</a>
+      <a href="#projects" class="btn-outline">View My Work</a>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERTISE -->
+<section id="expertise">
+  <div class="section-eyebrow">Core Domains</div>
+  <h2>What I bring to your organisation</h2>
+  <p class="section-intro">UAE-seasoned expertise across the full Finance & HR lifecycle — built for organisations demanding precision, compliance, and strategic insight.</p>
+
+  <div class="expertise-grid fade-in">
+    <div class="expertise-card">
+      <div class="exp-icon">
+        <svg viewBox="0 0 20 20" fill="none" stroke="#0F7B6C" stroke-width="1.6">
+          <rect x="2" y="3" width="16" height="14" rx="2"/>
+          <path d="M6 9h8M6 13h5" stroke-linecap="round"/>
+          <circle cx="15" cy="6" r="3" fill="#F8F7F4" stroke="#0F7B6C"/>
+          <path d="M14 6h2M15 5v2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="exp-title">UAE VAT & Corporate Tax</div>
+      <div class="exp-desc">End-to-end FTA compliance across multi-entity groups — VAT 201 filings, EmaraTax submissions, emirate-level allocation, Corporate Tax registrations, and Small Business Relief eligibility.</div>
+      <div class="exp-tags">
+        <span class="tag tag-teal">EmaraTax</span>
+        <span class="tag tag-teal">CT Compliance</span>
+        <span class="tag">FTA Liaison</span>
+      </div>
+    </div>
+
+    <div class="expertise-card">
+      <div class="exp-icon">
+        <svg viewBox="0 0 20 20" fill="none" stroke="#0F7B6C" stroke-width="1.6">
+          <rect x="2" y="4" width="16" height="12" rx="2"/>
+          <path d="M2 8h16" stroke-linecap="round"/>
+          <circle cx="7" cy="13" r="1.5"/>
+          <path d="M11 12h5M11 14h3" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="exp-title">WPS Payroll & EOSB</div>
+      <div class="exp-desc">Full-cycle WPS payroll for multi-company groups — salary disbursement, EOSB computation, gratuity, leave encashment, final settlement, and all MOHRE compliance documentation.</div>
+      <div class="exp-tags">
+        <span class="tag tag-teal">WPS</span>
+        <span class="tag tag-teal">EOSB / Gratuity</span>
+        <span class="tag">MOHRE</span>
+      </div>
+    </div>
+
+    <div class="expertise-card">
+      <div class="exp-icon">
+        <svg viewBox="0 0 20 20" fill="none" stroke="#0F7B6C" stroke-width="1.6">
+          <path d="M3 16L7 10l5 3 5-7" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="7" cy="10" r="1.5" fill="#E6F5F2" stroke="#0F7B6C"/>
+          <circle cx="12" cy="13" r="1.5" fill="#0F7B6C"/>
+        </svg>
+      </div>
+      <div class="exp-title">MIS Reporting & KPI Dashboards</div>
+      <div class="exp-desc">Board-ready management reports with cross-entity P&L consolidation, KPI tracking, headcount analytics, budget vs actual variance, and cash flow visibility for executive decision-making.</div>
+      <div class="exp-tags">
+        <span class="tag tag-teal">MIS Reports</span>
+        <span class="tag">P&L Analysis</span>
+        <span class="tag">Dashboards</span>
+      </div>
+    </div>
+
+    <div class="expertise-card">
+      <div class="exp-icon">
+        <svg viewBox="0 0 20 20" fill="none" stroke="#0F7B6C" stroke-width="1.6">
+          <circle cx="10" cy="7" r="3.5"/>
+          <path d="M3 17c0-3.866 3.134-7 7-7s7 3.134 7 7" stroke-linecap="round"/>
+          <path d="M14 9l1.5 1.5 3-3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="exp-title">Full-Cycle HR Management</div>
+      <div class="exp-desc">Recruitment to exit — contracts, onboarding, visa coordination, performance reviews, grievance handling, and HR policy drafting in full compliance with UAE Labour Law Decree No. 33/2021.</div>
+      <div class="exp-tags">
+        <span class="tag tag-teal">UAE Labour Law</span>
+        <span class="tag">Visa & PRO</span>
+        <span class="tag">Contracts & SOPs</span>
+      </div>
+    </div>
+
+    <div class="expertise-card">
+      <div class="exp-icon">
+        <svg viewBox="0 0 20 20" fill="none" stroke="#0F7B6C" stroke-width="1.6">
+          <rect x="3" y="3" width="14" height="14" rx="2"/>
+          <path d="M7 10h6M7 7h6M7 13h4" stroke-linecap="round"/>
+          <path d="M15 14l-1.5-1.5 1.5-1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="exp-title">Finance Automation & AI Tools</div>
+      <div class="exp-desc">Custom Excel and Google Sheets systems for payroll, VAT, P&L, and accounting workflows. Google Apps Script web applications. AI-powered tools and prompt engineering for financial analysis and HR automation.</div>
+      <div class="exp-tags">
+        <span class="tag tag-teal">Apps Script</span>
+        <span class="tag tag-amber">AI & Prompting</span>
+        <span class="tag">Excel / Sheets</span>
+      </div>
+    </div>
+
+    <div class="expertise-card">
+      <div class="exp-icon">
+        <svg viewBox="0 0 20 20" fill="none" stroke="#0F7B6C" stroke-width="1.6">
+          <path d="M10 2L18 6v5c0 4-3.5 7.5-8 9C5.5 18.5 2 15 2 11V6z"/>
+          <path d="M7 10l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="exp-title">Regulatory Compliance & Licensing</div>
+      <div class="exp-desc">Hands-on experience with UAE regulatory bodies — FTA tax filings, Dubai Municipality fee management, certified AML compliance, UAE trademark applications via MOCCAE/IPOS, and internal audit coordination across multi-entity groups.</div>
+      <div class="exp-tags">
+        <span class="tag tag-teal">AML Certified</span>
+        <span class="tag tag-teal">DM Fees</span>
+        <span class="tag">UAE Trademark</span>
+        <span class="tag">FTA</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" style="background:var(--bg2);">
+  <div class="section-eyebrow">Portfolio of Work</div>
+  <h2>Real systems. Real results.</h2>
+  <p class="section-intro">Tools, systems, and compliance solutions I designed and built — each solving a live business challenge across my group of companies.</p>
+
+  <div class="projects-grid">
+
+    <!-- PROJECT 01 - NIGHTCLUB/LOUNGE -->
+    <div class="project-card featured fade-in">
+      <div class="project-accent"></div>
+      <div>
+        <div class="project-number">01</div>
+        <div class="project-category">Hospitality Finance · Nightclub & Lounge Bar</div>
+        <div class="project-title">Night Venue Finance & DM Compliance System</div>
+        <div class="project-desc">Designed the complete financial and compliance structure for a nightclub and lounge bar entity in Dubai — a high-revenue, cash-intensive operation requiring rigorous revenue controls, Dubai Municipality fee management, and AML-compliant cash handling procedures.</div>
+        <ul class="project-outcomes">
+          <li>Dubai Municipality municipality fee tracking and monthly payment reconciliation</li>
+          <li>Revenue split by category — cover charges, beverage sales, VIP table reservations</li>
+          <li>AML-compliant cash handling SOPs and large cash transaction documentation</li>
+          <li>VAT 201 filing — standard-rated food & beverage and entertainment revenue</li>
+          <li>Supplier AP for beverages, DJ/entertainment, security, and venue operations</li>
+          <li>Nightly cash collection controls reconciled to POS system reports</li>
+        </ul>
+      </div>
+      <div>
+        <div class="demo-area">
+          <div class="demo-header">Night Venue · Monthly Finance Summary</div>
+          <div class="demo-row"><span class="demo-label">Cover Charge Revenue</span><span class="demo-value teal">AED 84,000</span></div>
+          <div class="demo-row"><span class="demo-label">Beverage Sales</span><span class="demo-value teal">AED 196,500</span></div>
+          <div class="demo-row"><span class="demo-label">VIP Table Revenue</span><span class="demo-value teal">AED 62,000</span></div>
+          <div class="demo-row"><span class="demo-label">Total Revenue</span><span class="demo-value teal" style="font-size:0.92rem;">AED 342,500</span></div>
+          <div class="demo-row"><span class="demo-label">DM Municipality Fee (7%)</span><span class="demo-value warn">AED 23,975</span></div>
+          <div class="demo-row"><span class="demo-label">VAT Output (5%)</span><span class="demo-value warn">AED 17,125</span></div>
+          <div class="demo-row"><span class="demo-label">Operating Expenses</span><span class="demo-value">AED 198,400</span></div>
+          <div class="demo-row"><span class="demo-label">Net Profit</span><span class="demo-pill">AED 103,000 ✓</span></div>
+        </div>
+        <div style="margin-top:0.7rem;font-size:0.7rem;color:var(--light);text-align:center;">Sample output · Figures illustrative · System auto-populated from POS & journal entries</div>
+      </div>
+    </div>
+
+    <!-- PROJECT 02 - WATERSPORTS -->
+    <div class="project-card fade-in">
+      <div class="project-accent"></div>
+      <div class="project-number">02</div>
+      <div class="project-category">Watersports & Leisure · Rental Operations Finance</div>
+      <div class="project-title">Jet Ski Rental Business — Finance & Asset Control</div>
+      <div class="project-desc">Built the accounting and compliance structure for a jet ski and watersports equipment rental business — seasonal, booking-based revenue with asset-heavy operations requiring depreciation tracking and tight cash controls.</div>
+      <ul class="project-outcomes">
+        <li>Daily booking revenue log reconciled against cash and card collections</li>
+        <li>Asset register with depreciation schedules for jet skis, equipment, and safety gear</li>
+        <li>Peak vs off-peak season cost analysis for staffing and maintenance planning</li>
+        <li>VAT on leisure rental services — standard rate output and input claims</li>
+      </ul>
+      <div class="demo-area" style="margin-top:1.2rem;">
+        <div class="demo-header">Watersports · Asset & Revenue Snapshot</div>
+        <div class="demo-row"><span class="demo-label">Monthly Rental Revenue</span><span class="demo-value teal">AED 58,200</span></div>
+        <div class="demo-row"><span class="demo-label">Fleet Depreciation (mo.)</span><span class="demo-value warn">AED 4,800</span></div>
+        <div class="demo-row"><span class="demo-label">Maintenance & Fuel</span><span class="demo-value">AED 9,100</span></div>
+        <div class="demo-row"><span class="demo-label">Net Contribution</span><span class="demo-pill">AED 44,300 ✓</span></div>
+      </div>
+    </div>
+
+    <!-- PROJECT 03 - IT GROUP MIS -->
+    <div class="project-card fade-in">
+      <div class="project-accent"></div>
+      <div class="project-number">03</div>
+      <div class="project-category">IT Company · Group Consolidated Reporting</div>
+      <div class="project-title">Multi-Entity MIS Dashboard & KPI Tracker</div>
+      <div class="project-desc">Built an executive-level management information system for a group with an IT company as the parent entity — consolidating P&L, HR, and compliance data across all 7 sister companies into one board-ready monthly pack.</div>
+      <ul class="project-outcomes">
+        <li>Consolidated P&L across 7 entities with sector-level segmentation</li>
+        <li>Revenue and gross margin tracked per business unit monthly</li>
+        <li>Payroll cost, headcount, and turnover rate dashboard by entity</li>
+        <li>Budget vs Actual variance with automated traffic-light indicators</li>
+      </ul>
+      <div class="demo-area" style="margin-top:1.2rem;">
+        <div class="demo-header">Group MIS · Consolidated Snapshot</div>
+        <div class="demo-row"><span class="demo-label">Total Group Revenue</span><span class="demo-value teal">AED 1,240,000</span></div>
+        <div class="demo-row"><span class="demo-label">Total Payroll Cost</span><span class="demo-value warn">AED 316,000</span></div>
+        <div class="demo-row"><span class="demo-label">Budget Variance</span><span class="demo-value pos">+4.2% ▲</span></div>
+        <div class="demo-row"><span class="demo-label">Group Net Profit</span><span class="demo-pill">AED 287,400 ✓</span></div>
+      </div>
+    </div>
+
+    <!-- PROJECT 04 - TECHNICAL SERVICES -->
+    <div class="project-card fade-in">
+      <div class="project-accent"></div>
+      <div class="project-number">04</div>
+      <div class="project-category">Technical Services · Project Cost & Billing</div>
+      <div class="project-title">Technical Services — Job Costing & Client Billing Tracker</div>
+      <div class="project-desc">Designed a project-based finance system for a technical services entity handling maintenance contracts and on-site service jobs — linking each job card to client billing, cost allocation, and profitability reporting.</div>
+      <ul class="project-outcomes">
+        <li>Job card linked to client invoice — revenue and cost matched per contract</li>
+        <li>Labour, material, and subcontractor costs allocated per project</li>
+        <li>AR aging tracker with overdue alerts per client</li>
+        <li>VAT-compliant tax invoices auto-generated from billing records</li>
+      </ul>
+      <div class="demo-area" style="margin-top:1.2rem;">
+        <div class="demo-header">Technical Services · Job Profitability</div>
+        <div class="demo-row"><span class="demo-label">Contract Billed (month)</span><span class="demo-value teal">AED 94,000</span></div>
+        <div class="demo-row"><span class="demo-label">Labour + Materials</span><span class="demo-value">AED 61,200</span></div>
+        <div class="demo-row"><span class="demo-label">AR Overdue (&gt;30 days)</span><span class="demo-value warn">AED 18,500</span></div>
+        <div class="demo-row"><span class="demo-label">Job Gross Margin</span><span class="demo-pill">34.9% ✓</span></div>
+      </div>
+    </div>
+
+    <!-- PROJECT 05 - GENERAL TRADING -->
+    <div class="project-card fade-in">
+      <div class="project-accent"></div>
+      <div class="project-number">05</div>
+      <div class="project-category">General Trading · Inventory & VAT Compliance</div>
+      <div class="project-title">Trading Company — Inventory, AP & VAT Management</div>
+      <div class="project-desc">Established the financial controls and compliance structure for a general trading company dealing in import and resale — covering supplier management, inventory valuation, and VAT on traded goods across the UAE and GCC markets.</div>
+      <ul class="project-outcomes">
+        <li>Purchase order to payment cycle — AP and supplier reconciliation</li>
+        <li>Inventory valued using weighted average cost method</li>
+        <li>VAT input credit tracking on goods from registered suppliers</li>
+        <li>Profit margin analysis by product category and supplier</li>
+      </ul>
+      <div class="demo-area" style="margin-top:1.2rem;">
+        <div class="demo-header">Trading · Inventory & Margin View</div>
+        <div class="demo-row"><span class="demo-label">Sales Revenue</span><span class="demo-value teal">AED 210,000</span></div>
+        <div class="demo-row"><span class="demo-label">Cost of Goods Sold</span><span class="demo-value">AED 148,000</span></div>
+        <div class="demo-row"><span class="demo-label">VAT Input Recoverable</span><span class="demo-value pos">AED 7,400</span></div>
+        <div class="demo-row"><span class="demo-label">Gross Margin</span><span class="demo-pill">29.5% ✓</span></div>
+      </div>
+    </div>
+
+    <!-- PROJECT 06 - GROUP HR -->
+    <div class="project-card fade-in">
+      <div class="project-accent"></div>
+      <div class="project-number">06</div>
+      <div class="project-category">Group HR · Multi-Sector Workforce Management</div>
+      <div class="project-title">Group-Wide WPS Payroll & HR Compliance System</div>
+      <div class="project-desc">Designed and implemented a unified HR framework and WPS payroll system covering diverse workforce types — office staff, hospitality and nightlife crew, watersports instructors, technical field staff — across all 7 sister companies.</div>
+      <ul class="project-outcomes">
+        <li>Role-specific employment contracts per UAE Labour Law No. 33/2021</li>
+        <li>WPS payroll with overtime at 1.25× / 1.5× per sector and shift type</li>
+        <li>EOSB, gratuity, and final settlement calculators for all employee types</li>
+        <li>Visa coordination and PRO process management across all entities</li>
+      </ul>
+      <div class="demo-area" style="margin-top:1.2rem;">
+        <div class="demo-header">Group HR · Payroll & Headcount Summary</div>
+        <div class="demo-row"><span class="demo-label">Total Headcount</span><span class="demo-value teal">47 Employees</span></div>
+        <div class="demo-row"><span class="demo-label">Monthly WPS Payroll</span><span class="demo-value">AED 186,400</span></div>
+        <div class="demo-row"><span class="demo-label">EOSB Provision (mo.)</span><span class="demo-value warn">AED 15,533</span></div>
+        <div class="demo-row"><span class="demo-label">Compliance Status</span><span class="demo-pill">FTA · MOHRE · WPS ✓</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-eyebrow">Competency Profile</div>
+  <h2>Technical & professional proficiency</h2>
+  <p class="section-intro">Deep UAE regulatory knowledge combined with modern digital tools — including AI and prompt engineering — to deliver finance and HR outcomes faster and smarter.</p>
+
+  <div class="skills-layout fade-in">
+    <div>
+      <div class="skill-group-title">Finance & Compliance</div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name">UAE VAT & Corporate Tax</span><span class="skill-pct">Expert</span></div>
+        <div class="skill-bar"><div class="skill-fill" style="width:96%"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name">WPS Payroll & EOSB</span><span class="skill-pct">Expert</span></div>
+        <div class="skill-bar"><div class="skill-fill" style="width:95%"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name">AP / AR & Reconciliations</span><span class="skill-pct">Expert</span></div>
+        <div class="skill-bar"><div class="skill-fill" style="width:94%"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name">MIS & KPI Reporting</span><span class="skill-pct">Advanced</span></div>
+        <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name">Financial Statements & Audit</span><span class="skill-pct">Advanced</span></div>
+        <div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name">Budgeting & Cost Control</span><span class="skill-pct">Advanced</span></div>
+        <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="skill-group-title">Technology & HR</div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name">Advanced Excel & Google Sheets</span><span class="skill-pct">Expert</span></div>
+        <div class="skill-bar"><div class="skill-fill" style="width:95%"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name">EmaraTax / UAE Gov Portals</span><span class="skill-pct">Expert</span></div>
+        <div class="skill-bar"><div class="skill-fill" style="width:96%"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name">UAE Labour Law & HR Policy</span><span class="skill-pct">Expert</span></div>
+        <div class="skill-bar"><div class="skill-fill" style="width:93%"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name">AI & Prompt Engineering</span><span class="skill-pct">Proficient</span></div>
+        <div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name">Google Apps Script</span><span class="skill-pct">Proficient</span></div>
+        <div class="skill-bar"><div class="skill-fill" style="width:78%"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name">SAP ERP</span><span class="skill-pct">Certified</span></div>
+        <div class="skill-bar"><div class="skill-fill" style="width:72%"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="certs-grid fade-in">
+    <div class="cert-card">
+      <div class="cert-icon">🎓</div>
+      <div>
+        <div class="cert-name">ACCA — Pursuing</div>
+        <div class="cert-body">Skills Level · In Progress</div>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">📋</div>
+      <div>
+        <div class="cert-name">MBA in Finance — Pursuing</div>
+        <div class="cert-body">Jaipur National University · In Progress</div>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">🛡️</div>
+      <div>
+        <div class="cert-name">Certified AML Training</div>
+        <div class="cert-body">KHDA Attested · Anti-Money Laundering</div>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">👥</div>
+      <div>
+        <div class="cert-name">Certified HR Planner</div>
+        <div class="cert-body">Human Resource Planning · Certified</div>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">⚙️</div>
+      <div>
+        <div class="cert-name">SAP Certified</div>
+        <div class="cert-body">SAP Authorized Training Partner · ERP</div>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">🏆</div>
+      <div>
+        <div class="cert-name">Best Employee of the Year</div>
+        <div class="cert-body">Awarded 2025 & 2019 · Two organisations</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-eyebrow">Get In Touch</div>
+  <h2>Open to senior HR & Finance roles</h2>
+  <p class="section-intro">Available for HR Manager, Finance Manager, Senior Accountant, and Group HR & Finance Head positions across the UAE.</p>
+
+  <div class="contact-layout fade-in">
+    <div>
+      <div class="avail-badge">
+        <div class="avail-dot"></div>
+        Available for Hire · Dubai, UAE
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5" stroke-linecap="round">
+            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.81 19.79 19.79 0 01.01 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z"/>
+          </svg>
+        </div>
+        <div class="contact-detail">
+          <div class="lbl">Phone / WhatsApp</div>
+          <div class="val"><a href="tel:+971563773203">+971 56 377 3203</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5" stroke-linecap="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </div>
+        <div class="contact-detail">
+          <div class="lbl">Email</div>
+          <div class="val"><a href="mailto:sneha.sns9520@gmail.com">sneha.sns9520@gmail.com</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5" stroke-linecap="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+        <div class="contact-detail">
+          <div class="lbl">Location</div>
+          <div class="val" style="color:rgba(255,255,255,0.9)">Rashidiya, Dubai, UAE</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="contact-panel">
+        <div class="contact-panel-title">Target Roles</div>
+        <div style="margin-bottom:1.4rem;">
+          <span class="tag-light bright">HR Manager</span>
+          <span class="tag-light bright">Finance Manager</span>
+          <span class="tag-light bright">Accounts Manager</span>
+          <span class="tag-light bright">Group HR & Finance Head</span>
+          <span class="tag-light">Senior Accountant</span>
+          <span class="tag-light">Finance & HR Head</span>
+          <span class="tag-light">Compliance Manager</span>
+        </div>
+        <div class="contact-panel-title">Preferred Industries</div>
+        <div>
+          <span class="tag-light">Hospitality</span>
+          <span class="tag-light">Real Estate</span>
+          <span class="tag-light">Trading & FMCG</span>
+          <span class="tag-light">Consultancy</span>
+          <span class="tag-light">Technical Services</span>
+          <span class="tag-light">Free Zone Entities</span>
+        </div>
+        <a href="mailto:sneha.sns9520@gmail.com" class="btn-white">Send a Message</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Sneha Sindhu · HR & Finance Manager · Dubai, UAE · 2026</p>
+  <p style="margin-top:0.3rem;opacity:0.6;">ACCA · MBA in Finance · Certified AML · SAP Certified · Certified HR Planner</p>
+</footer>
+
+<script>
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
